@@ -1,0 +1,110 @@
+/* ===== NAVBAR RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background-color: #0e0901; /* BLACK */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* ===== LOGO ===== */
+.logo h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+/* ===== NAV LINKS ===== */
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Hover underline animation */
+.navbar li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #ffd700;
+    transition: width 0.3s ease;
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+.navbar li a:hover {
+    color: #ffd700;
+}
+
+/* ===== BUTTON CONTAINER ===== */
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* ===== BUTTONS ===== */
+.signup-btn,
+.login-btn,
+.dashboard-btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+/* Button links */
+.signup-btn a,
+.login-btn a,
+.dashboard-btn a {
+    text-decoration: none;
+    color: #ff6600;
+    font-weight: bold;
+}
+
+/* Hover effects */
+.signup-btn:hover,
+.login-btn:hover,
+.dashboard-btn:hover {
+    background-color: #ffd700;
+    transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .navbar {
+        display: none;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

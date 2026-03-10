@@ -1,0 +1,152 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9fbf9; /* Very light green tint */
+    color: #333;
+}
+
+.form-section {
+    display: flex;
+    min-height: calc(100vh - 80px); /* Adjust based on navbar height */
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Split Layout */
+.hero-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 500px;
+}
+
+.hero-left img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-container {
+    flex: 1;
+    max-width: 500px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    margin-left: 50px;
+}
+
+/* Typography */
+h2 {
+    font-size: 2rem;
+    color: #2d5a27; /* Sustainable Green */
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+p {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="password"],
+.form-group input[type="date"],
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
+
+.form-group input:focus, 
+.form-group select:focus {
+    border-color: #b8fd15;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.2);
+}
+
+/* Gender Radio Buttons */
+.form-group div.radio-group {
+    display: flex;
+    gap: 15px;
+    padding-top: 5px;
+}
+
+/* Error Messages */
+.error-message {
+    color: #e53935;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #f57c00; /* Food-inspired Orange */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:  0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #e66a00;
+    transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero-left {
+        display: none; /* Hide image on smaller screens */
+    }
+    .form-container {
+        margin-left: 0;
+    }
+}
+input:invalid {
+    border-color: #ffdddd;
+}
+
+.error-message {
+    color: #d9534f;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-top: 4px;
+    display: block;
+}

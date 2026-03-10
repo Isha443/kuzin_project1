@@ -1,0 +1,137 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #030200;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.header .logo h1 {
+    font-size: 28px;
+}
+
+.navbar {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #ff6600;
+} 
+
+
+
+.hero-left{
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+   
+}
+.hero-image{
+    max-width: 25%;
+    height: 400px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.auth-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.form-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+    justify-content: first baseline;
+}
+
+.input-group label {
+    font-size: 16px;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #fafafa;
+}
+
+.input-group input:focus {
+    border-color: #0e0901;
+    outline: none;
+}
+
+.cta-btn {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.cta-btn:hover {
+    background-color: #ffd700;
+    color: #333;
+}
+
+.signup-link, .login-link {
+    font-size: 14px;
+    color: #333;
+}
+
+.signup-link a, .login-link a {
+    color: #ff6600;
+    text-decoration: none;
+}
+
+.signup-link a:hover, .login-link a:hover {
+    color: #ffd700;
+} 
